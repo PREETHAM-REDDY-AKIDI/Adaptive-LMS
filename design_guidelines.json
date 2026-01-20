@@ -1,0 +1,156 @@
+{
+  "brand_identity": {
+    "name": "AdaptiveLMS",
+    "core_values": ["Growth", "Clarity", "Flow", "Intelligence"],
+    "emotional_tone": {
+      "student": "Encouraging, Focused, Fluid",
+      "admin": "Authoritative, Dense, Insightful"
+    }
+  },
+  "typography": {
+    "primary_font": {
+      "name": "Plus Jakarta Sans",
+      "usage": "Headings, Navigation, Buttons",
+      "import_url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap",
+      "css_variable": "--font-jakarta"
+    },
+    "secondary_font": {
+      "name": "Manrope",
+      "usage": "Body text, Data tables, Numbers, UI Elements",
+      "import_url": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap",
+      "css_variable": "--font-manrope"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Electric Indigo",
+        "hex": "#4F46E5",
+        "tailwind": "indigo-600",
+        "description": "Used for primary actions, active states, and brand moments."
+      },
+      "secondary": {
+        "name": "Soft Sage",
+        "hex": "#10B981",
+        "tailwind": "emerald-500",
+        "description": "Used for success states, progress indicators, and growth metaphors."
+      },
+      "accent": {
+        "name": "Warm Coral",
+        "hex": "#F43F5E",
+        "tailwind": "rose-500",
+        "description": "Used for alerts, urgent notifications, and 'hot' streaks."
+      },
+      "background": {
+        "light": "#F8FAFC",
+        "dark": "#0F172A",
+        "paper": "#FFFFFF"
+      },
+      "text": {
+        "primary": "#0F172A",
+        "secondary": "#64748B",
+        "muted": "#94A3B8"
+      }
+    },
+    "shadcn_overrides": {
+      "light": {
+        "--background": "210 40% 98%",
+        "--foreground": "222 47% 11%",
+        "--card": "0 0% 100%",
+        "--card-foreground": "222 47% 11%",
+        "--popover": "0 0% 100%",
+        "--popover-foreground": "222 47% 11%",
+        "--primary": "243 75% 59%",
+        "--primary-foreground": "210 40% 98%",
+        "--secondary": "210 40% 96.1%",
+        "--secondary-foreground": "222 47% 11%",
+        "--muted": "210 40% 96.1%",
+        "--muted-foreground": "215.4 16.3% 46.9%",
+        "--accent": "210 40% 96.1%",
+        "--accent-foreground": "222 47% 11%",
+        "--destructive": "0 84.2% 60.2%",
+        "--destructive-foreground": "210 40% 98%",
+        "--border": "214.3 31.8% 91.4%",
+        "--input": "214.3 31.8% 91.4%",
+        "--ring": "243 75% 59%",
+        "--radius": "0.75rem"
+      },
+      "dark": {
+        "--background": "222 47% 11%",
+        "--foreground": "210 40% 98%",
+        "--card": "222 47% 11%",
+        "--card-foreground": "210 40% 98%",
+        "--popover": "222 47% 11%",
+        "--popover-foreground": "210 40% 98%",
+        "--primary": "243 75% 59%",
+        "--primary-foreground": "210 40% 98%",
+        "--secondary": "217.2 32.6% 17.5%",
+        "--secondary-foreground": "210 40% 98%",
+        "--muted": "217.2 32.6% 17.5%",
+        "--muted-foreground": "215 20.2% 65.1%",
+        "--accent": "217.2 32.6% 17.5%",
+        "--accent-foreground": "210 40% 98%",
+        "--destructive": "0 62.8% 30.6%",
+        "--destructive-foreground": "210 40% 98%",
+        "--border": "217.2 32.6% 17.5%",
+        "--input": "217.2 32.6% 17.5%",
+        "--ring": "243 75% 59%"
+      }
+    }
+  },
+  "layout_system": {
+    "spacing_scale": "Generous (2x standard). Use p-6, p-8, p-12 for containers.",
+    "student_dashboard": {
+      "grid_mode": "Mode A (Bento/Tetris)",
+      "columns": "grid-cols-1 md:grid-cols-8 lg:grid-cols-12",
+      "gap": "gap-6 md:gap-8",
+      "rules": "Asymmetry is key. Mix wide hero cards with small stat squares."
+    },
+    "admin_dashboard": {
+      "grid_mode": "Mode B (High Density)",
+      "columns": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4",
+      "gap": "gap-4",
+      "rules": "Uniformity and scanability. Fill the screen. No jagged bottoms."
+    }
+  },
+  "component_styles": {
+    "buttons": {
+      "base": "font-medium transition-all duration-200 active:scale-95",
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg shadow-primary/25 rounded-full px-8",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 rounded-full px-6",
+      "ghost": "hover:bg-accent hover:text-accent-foreground rounded-lg"
+    },
+    "cards": {
+      "student": "bg-card border-none shadow-xl shadow-black/5 hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300 rounded-2xl",
+      "admin": "bg-card border border-border shadow-sm rounded-xl"
+    },
+    "inputs": {
+      "style": "bg-muted/50 border-transparent focus:border-primary focus:bg-background transition-all duration-200 rounded-lg h-12"
+    }
+  },
+  "assets": {
+    "hero_images": {
+      "student_login": "https://images.unsplash.com/photo-1767102060241-130cb9260718?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHxzdHVkZW50JTIwc3R1ZHlpbmclMjBsYXB0b3AlMjBsaWJyYXJ5fGVufDB8fHx8MTc2ODkyNTM5MHww&ixlib=rb-4.1.0&q=85",
+      "admin_banner": "https://images.pexels.com/photos/18435276/pexels-photo-18435276.jpeg"
+    },
+    "placeholders": {
+      "course_cover_abstract": "https://images.pexels.com/photos/28428586/pexels-photo-28428586.jpeg",
+      "team_photo": "https://images.pexels.com/photos/5685822/pexels-photo-5685822.jpeg",
+      "user_avatar_fallback": "https://api.dicebear.com/7.x/avataaars/svg?seed=Felix"
+    },
+    "icons": {
+      "library": "lucide-react",
+      "preferred_set": "Lucide for UI, Phosphor (Duotone) for Feature Highlights"
+    }
+  },
+  "universal_guidelines": [
+    "Fusion over Imitation: Mix 'Gaming HUD' aesthetics (for progress) with 'Swiss Print' (for content).",
+    "Emotion First: Student view should feel 'Flowy' and 'Safe'. Admin view should feel 'Sharp' and 'Powerful'.",
+    "Negative Space: Don't clutter the student view. One task at a time.",
+    "Contrast: Use the 'Electric Indigo' sparingly but boldly to guide attention.",
+    "Anti-Pattern: Avoid generic 'Bootstrap' grids. Use the Bento grid for the student dashboard.",
+    "Micro-Interactions: Every button press, card hover, and progress update must have a smooth animation (framer-motion).",
+    "Accessibility: Ensure all text on colored backgrounds meets APCA contrast standards."
+  ],
+  "instructions_to_main_agent": "1. Install 'lucide-react' and 'framer-motion'. 2. Update 'tailwind.config.js' with the provided colors and radius. 3. Create a 'Layout' component that switches between Student (Centered/Bento) and Admin (Sidebar/Dense) modes. 4. Use the provided image URLs for the respective sections. 5. Implement the 'Dark Mode' toggle immediately."
+}
